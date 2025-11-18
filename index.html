@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda Asmed & Mayerly | Invitación Elegante</title>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Fuentes de Google -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600&family=Playfair+Display:wght@400;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Reset y estilos base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        html, body {
+            width: 100%;
+            max-width: 100%;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+        
+        body {
+            font-family: 'Cormorant Garamond', serif;
+            background-color: #fdf6ec;
+            color: #1a1a1a;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Colores personalizados */
+        .bg-marsala { background-color: #56070c; }
+        .text-marsala { color: #56070c; }
+        .bg-gold-elegant { background-color: #C8AA6E; }
+        .text-gold-elegant { color: #C8AA6E; }
+        .bg-cream-bg { background-color: #fdf6ec; }
+        .text-text-dark { color: #1a1a1a; }
+        .border-gold-elegant { border-color: #C8AA6E; }
+
+        /* Utilidades */
+        .text-center { text-align: center; }
+        .mx-auto { margin-left: auto; margin-right: auto; }
+        .mb-4 { margin-bottom: 1rem; }
+        .mb-10 { margin-bottom: 2.5rem; }
+        .mt-10 { margin-top: 2.5rem; }
+        .mt-16 { margin-top: 4rem; }
+        .py-20 { padding-top: 5rem; padding-bottom: 5rem; }
+        .py-16 { padding-top: 4rem; padding-bottom: 4rem; }
+        .py-3 { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+        .px-4 { padding-left: 1rem; padding-right: 1rem; }
+        .px-8 { padding-left: 2rem; padding-right: 2rem; }
+        .p-10 { padding: 2.5rem; }
+        .p-14 { padding: 3.5rem; }
+        .rounded-lg { border-radius: 0.5rem; }
+        .rounded-xl { border-radius: 0.75rem; }
+        .rounded-full { border-radius: 9999px; }
+        .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); }
+        .shadow-inner { box-shadow: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06); }
+        .border-2 { border-width: 2px; }
+        .border-b-2 { border-bottom-width: 2px; }
+        .pb-5 { padding-bottom: 1.25rem; }
+        .mb-6 { margin-bottom: 1.5rem; }
+        .mb-12 { margin-bottom: 3rem; }
+        .mb-5 { margin-bottom: 1.25rem; }
+        .flex { display: flex; }
+        .items-center { align-items: center; }
+        .justify-center { justify-content: center; }
+        .justify-around { justify-content: space-around; }
+        .grid { display: grid; }
+        .block { display: block; }
+        .inline-flex { display: inline-flex; }
+        .max-w-4xl { max-width: 56rem; }
+        .max-w-lg { max-width: 32rem; }
+        .max-w-3xl { max-width: 48rem; }
+        .w-full { width: 100%; }
+        .h-auto { height: auto; }
+        .transition { transition: all 0.3s ease; }
+        .bg-transparent { background-color: transparent; }
+        .bg-white { background-color: white; }
+        .text-white { color: white; }
+        .text-gray-700 { color: #374151; }
+        .text-gray-500 { color: #6b7280; }
+        .text-gray-200 { color: #e5e7eb; }
+        .text-2xl { font-size: 1.5rem; }
+        .text-3xl { font-size: 1.875rem; }
+        .text-4xl { font-size: 2.25rem; }
+        .text-5xl { font-size: 3rem; }
+        .text-7xl { font-size: 4.5rem; }
+        .text-9xl { font-size: 8rem; }
+        .text-xl { font-size: 1.25rem; }
+        .text-lg { font-size: 1.125rem; }
+        .text-base { font-size: 1rem; }
+        .font-light { font-weight: 300; }
+        .font-semibold { font-weight: 600; }
+        .font-bold { font-weight: 700; }
+        .font-medium { font-weight: 500; }
+        .italic { font-style: italic; }
+        .tracking-widest { letter-spacing: 0.1em; }
+        .leading-snug { line-height: 1.375; }
+        .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+        .gap-8 { gap: 2rem; }
+        .space-y-6 > * + * { margin-top: 1.5rem; }
+        .space-x-8 > * + * { margin-left: 2rem; }
+
+        @media (min-width: 768px) {
+            .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+            .sm\:flex-row { flex-direction: row; }
+            .sm\:space-y-0 > * + * { margin-top: 0; }
+            .sm\:space-x-8 > * + * { margin-left: 2rem; }
+            .sm\:text-3xl { font-size: 1.875rem; }
+            .sm\:text-5xl { font-size: 3rem; }
+            .sm\:text-9xl { font-size: 8rem; }
+            .sm\:p-14 { padding: 3.5rem; }
+        }
+
+        /* Fuentes personalizadas */
+        .font-script {
+            font-family: 'Great Vibes', cursive;
+        }
+        
+        .font-display {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .font-serif-body {
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        /* Estilo del divisor dorado */
+        .divider {
+            width: 80px;
+            height: 1.5px;
+            background-color: #C8AA6E;
+            margin: 15px auto 40px;
+        }
+
+        /* Sección de portada */
+        .seccion-portada {
+            background-image: url('portada.png'); 
+            background-size: cover;
+            background-position: center 30%; 
+            height: 100vh;
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .portada-contenido {
+            max-width: 90%;
+            padding: 2.5rem 1.5rem;
+            background-color: rgba(0, 0, 0, 0.55);
+            border-radius: 0.5rem;
+        }
+
+        /* Galería */
+        .galeria-item {
+            background-size: cover;
+            background-position: center;
+            border-radius: 8px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+            overflow: hidden;
+            height: 400px;
+        }
+        
+        .foto-galeria-1 {
+            background-image: url('invitacion2.png');
+        }
+
+        .foto-galeria-2 {
+            background-image: url('invitacion3.png');
+        }
+
+        /* Botón de música */
+        .music-player {
+            position: fixed;
+            top: 25px;
+            right: 25px;
+            z-index: 1000;
+            opacity: 1 !important;
+            visibility: visible !important;
+        }
+        
+        .music-btn {
+            background-color: #56070c;
+            color: #fdf6ec;
+            border-radius: 9999px;
+            padding: 15px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transition: all 0.3s ease;
+            font-size: 1.2rem;
+            border: none;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            opacity: 1 !important;
+            visibility: visible !important;
+        }
+        
+        .music-btn:hover {
+            background-color: #C8AA6E;
+            color: #56070c;
+            transform: scale(1.1);
+        }
+
+        /* Bloques de evento */
+        .bloque-evento {
+            text-align: center;
+            padding: 2rem;
+            border-bottom: 3px solid #C8AA6E;
+            border-radius: 8px;
+            margin-bottom: 25px;
+        }
+        
+        .bloque-evento .fas {
+            display: block;
+            margin: 0 auto 10px;
+            color: #C8AA6E;
+            font-size: 2.5rem;
+        }
+
+        /* Bloques de información */
+        .bloque-info {
+            background-color: #fff;
+            padding: 2.5rem;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            border: 1px solid #eee;
+            margin-bottom: 30px;
+        }
+
+        /* RSVP - CORREGIDO: Botones del mismo tamaño */
+        .bloque-rsvp {
+            background-color: #56070c;
+            padding: 3rem 2rem;
+            border-radius: 0.75rem;
+        }
+        
+        .rsvp-instruction {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.2rem;
+            line-height: 1.5;
+            max-width: 80%;
+            margin: 0 auto 1.5rem;
+            color: #e5e7eb;
+            font-style: italic;
+        }
+        
+        .rsvp-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            background: #25D366;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            min-width: 200px;
+            justify-content: center;
+            font-size: 1rem;
+        }
+        
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 10px rgba(37, 211, 102, 0.3);
+        }
+
+        /* Líneas curvas SVG */
+        .curved-line {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        /* Botón de descubrir invitación - CORREGIDO */
+        .discover-btn {
+            background: transparent;
+            border: 2px solid #C8AA6E;
+            color: #C8AA6E;
+            padding: 12px 24px;
+            border-radius: 30px;
+            font-size: 1.125rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            margin: 2.5rem auto 0;
+        }
+        
+        .discover-btn:hover {
+            background: #C8AA6E;
+            color: #56070c;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .music-player {
+                top: 15px;
+                right: 15px;
+            }
+            
+            .music-btn {
+                padding: 12px;
+                font-size: 1rem;
+            }
+            
+            .seccion-portada {
+                background-position: center center;
+            }
+            
+            .text-7xl {
+                font-size: 3.5rem;
+            }
+            
+            .text-9xl {
+                font-size: 5rem;
+            }
+            
+            .rsvp-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .whatsapp-btn {
+                width: 100%;
+                max-width: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Botón de música -->
+    <div class="music-player">
+        <button class="music-btn" id="musicButton">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="weddingSong" loop>
+            <source src="cancion.mp3" type="audio/mpeg">
+        </audio>
+    </div>
+
+    <!-- Portada -->
+    <header class="seccion-portada">
+        <div class="portada-contenido text-center text-white">
+            <h2 class="text-2xl sm:text-3xl font-display font-light tracking-widest mb-4">NUESTRA BODA</h2>
+            <h1 class="text-7xl sm:text-9xl font-script text-gold-elegant mb-4">Asmed <br>& <br>Mayerly</h1>
+            <h3 class="text-4xl sm:text-5xl font-script text-white mb-4 mt-2">¡La boda más esperada del año!</h3>
+            
+            <button id="scroll-btn" class="discover-btn">
+                <i class="fas fa-chevron-down mr-3 text-xl"></i> DESCUBRE LA INVITACIÓN
+            </button>
+        </div>
+    </header>
+
+    <!-- Línea de separación -->
+    <svg class="curved-line bg-cream-bg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+        <path d="M0,30 C300,100 700,0 1000,30 L1000,100 L0,100 Z" fill="#56070c"></path>
+    </svg>
+
+    <!-- Bienvenida y cuenta regresiva -->
+    <section id="seccion-bienvenida" class="py-20 px-4 text-center bg-cream-bg">
+        <div class="max-w-4xl mx-auto bg-white p-10 sm:p-14 rounded-xl shadow-lg">
+            <div>
+                <h2 class="text-3xl font-display font-semibold text-marsala">¡ES UN PLACER INVITARTE!</h2>
+                <div class="divider"></div>
+            </div>
+
+            <p class="text-2xl italic font-script text-text-dark mb-10">
+                "Porque la felicidad es más grande cuando se comparte, deseamos que nos acompañes en el día en que unimos nuestras vidas en matrimonio."
+            </p>
+
+            <!-- Cuenta regresiva -->
+            <div class="max-w-lg mx-auto p-8 border border-gold-elegant rounded-lg shadow-inner bg-cream-bg">
+                <h3 class="text-xl font-display text-marsala mb-5">FALTAN SÓLO:</h3>
+                <div id="countdown" class="flex justify-around text-5xl font-bold text-text-dark">
+                    <div class="time-unit" id="days">--<span class="block text-marsala text-lg font-normal mt-2">Días</span></div>
+                    <div class="time-unit" id="hours">--<span class="block text-marsala text-lg font-normal mt-2">Horas</span></div>
+                    <div class="time-unit" id="minutes">--<span class="block text-marsala text-lg font-normal mt-2">Minutos</span></div>
+                    <div class="time-unit" id="seconds">--<span class="block text-marsala text-lg font-normal mt-2">Segundos</span></div>
+                </div>
+            </div>
+            
+            <p class="text-2xl font-display mt-10 text-marsala">
+                El Viernes 19 de Diciembre
+            </p>
+        </div>
+    </section>
+
+    <!-- Línea de separación -->
+    <svg class="curved-line curved-line-inverted bg-cream-bg" viewBox="0 0 1000 100" preserveAspectRatio="none">
+        <path d="M0,70 C300,0 700,100 1000,70 L1000,0 L0,0 Z" fill="#FFFFFF"></path>
+    </svg>
+
+    <!-- Galería -->
+    <section class="py-16 px-4 text-center bg-white">
+        <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="galeria-item foto-galeria-1"></div>
+            <div class="galeria-item foto-galeria-2"></div>
+        </div>
+    </section>
+
+    <!-- Separador -->
+    <svg viewBox="0 0 1000 50" preserveAspectRatio="none" class="w-full h-auto block" style="transform: translateY(1px); background-color: white;">
+        <path d="M0,50 C250,0 750,50 1000,0 L1000,50 L0,50 Z" fill="#56070c"></path>
+    </svg>
+
+    <!-- Ubicación y horarios -->
+    <section class="py-20 px-4 text-center bg-cream-bg">
+        <div class="max-w-4xl mx-auto bg-white p-10 sm:p-14 rounded-xl shadow-lg">
+            <h2 class="text-3xl font-display font-semibold text-marsala">DÓNDE Y CUÁNDO</h2>
+            <div class="divider"></div>
+
+            <!-- Ceremonia -->
+            <div class="bloque-evento mb-12">
+                <i class="fas fa-church"></i>
+                <h3 class="text-2xl font-display text-marsala font-semibold mb-2 mt-4">CEREMONIA</h3>
+                <p class="text-base text-gray-700">Hora: 7:30 PM (19:30 hrs)</p>
+                <p class="text-base text-gray-700">Iglesia Antioquia, Pje Sibaya 16</p>
+                <a href="https://maps.app.goo.gl/53j8LDcp9idiMVgQ8" class="inline-flex bg-gold-elegant text-white px-6 py-3 rounded-full font-medium mt-6 transition hover:bg-yellow-600 text-marsala" target="_blank">
+                    VER UBICACIÓN
+                </a>
+            </div>
+            
+            <!-- Recepción -->
+            <div class="bloque-evento mb-0">
+                <i class="fas fa-glass-cheers"></i>
+                <h3 class="text-2xl font-display text-marsala font-semibold mb-2 mt-4">RECEPCIÓN Y CENA</h3>
+                <p class="text-base text-gray-700">Hora: 10:00 PM (22:00 hrs)</p>
+                <p class="text-base text-gray-700">Lugar de la Recepción (Por definir)</p>
+                <a href="https://maps.app.goo.gl/Q9LDay81qW3L2dPi9?g_st=aw" class="inline-flex bg-gold-elegant text-white px-6 py-3 rounded-full font-medium mt-6 transition hover:bg-yellow-600 text-marsala" target="_blank">
+                    VER UBICACIÓN
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Separador -->
+    <div class="h-16 w-full bg-cream-bg relative overflow-hidden">
+        <svg viewBox="0 0 1000 100" preserveAspectRatio="none" class="w-full h-full absolute top-0">
+            <path d="M0,0 C250,100 750,0 1000,100 L1000,0 L0,0 Z" fill="#56070c"></path>
+        </svg>
+    </div>
+
+    <!-- Detalles y RSVP -->
+    <section class="py-20 px-4 text-center bg-gray-50">
+        <div class="max-w-4xl mx-auto bg-white p-10 sm:p-14 rounded-xl shadow-lg">
+            <!-- Vestimenta -->
+            <div class="bloque-info">
+                <h2 class="text-2xl font-display font-semibold text-marsala mb-4">VESTIMENTA</h2>
+                <p class="font-display text-4xl font-bold text-marsala mb-3">FORMAL</p>
+            </div>
+
+            <!-- Nuestra fe -->
+            <div class="bloque-info">
+                <h2 class="text-2xl font-display font-semibold text-marsala mb-4">NUESTRA FE</h2>
+                <p class="font-script text-3xl italic text-marsala mb-3 leading-snug">
+                    "Y si alguno prevaleciere contra uno, dos le resistirán; y cordón de tres dobleces no se rompe pronto"
+                </p>
+                <p class="text-lg text-gray-700 font-serif-body">Eclesiastés 4:12</p>
+            </div>
+            
+            <!-- RSVP - CORREGIDO: Botones del mismo tamaño -->
+            <div class="bloque-rsvp text-white mt-16">
+                <h2 class="text-3xl font-display font-semibold text-white border-b-2 border-gold-elegant pb-5 mb-6">CONFIRMA TU ASISTENCIA</h2>
+                
+                <p class="rsvp-instruction">
+                    Confirmar tu asistencia es de suma importancia para que cada detalle que planeamos salga como lo esperamos.
+                </p>
+
+                <p class="font-display text-4xl font-bold text-gold-elegant mb-10">Avísanos antes del 1 de DICIEMBRE 2025</p>
+                
+                <div class="rsvp-buttons">
+                    <a href="https://wa.me/+56976425245" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp mr-3 text-xl"></i> CONFIRMAR NOVIO
+                    </a>
+                    <a href="https://wa.me/+56954858372" class="whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp mr-3 text-xl"></i> CONFIRMAR NOVIA
+                    </a>
+                </div>
+            </div>
+            
+            <p class="text-gray-500 mt-12 italic text-lg font-serif-body">¡Gracias por ser parte de nuestra historia!</p>
+        </div>
+    </section>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Control de música
+            const musicButton = document.getElementById('musicButton');
+            const weddingSong = document.getElementById('weddingSong');
+            
+            musicButton.addEventListener('click', function() {
+                if (weddingSong.paused) {
+                    weddingSong.play().catch(error => {
+                        console.error("Error al reproducir audio:", error);
+                    });
+                    musicButton.innerHTML = '<i class="fas fa-pause"></i>';
+                } else {
+                    weddingSong.pause();
+                    musicButton.innerHTML = '<i class="fas fa-music"></i>';
+                }
+            });
+            
+            // Scroll suave - CORREGIDO: Ahora funciona correctamente
+            const scrollBtn = document.getElementById('scroll-btn');
+            scrollBtn.addEventListener('click', function() {
+                document.getElementById('seccion-bienvenida').scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+            
+            // Cuenta regresiva
+            const fechaBoda = new Date("December 19, 2025 19:30:00").getTime();
+            
+            function actualizarCountdown() {
+                const ahora = new Date().getTime();
+                const diferencia = fechaBoda - ahora;
+                
+                const dias = Math.floor(diferencia / (1000 * 60 * 60 * 24));
+                const horas = Math.floor((diferencia % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutos = Math.floor((diferencia % (1000 * 60 * 60)) / (1000 * 60));
+                const segundos = Math.floor((diferencia % (1000 * 60)) / 1000);
+                
+                if (diferencia < 0) {
+                    clearInterval(intervalo);
+                    document.getElementById('countdown').innerHTML = "<div class='text-2xl p-4 text-marsala font-bold font-display'>¡EL GRAN DÍA ES HOY!</div>";
+                } else {
+                    document.getElementById('days').innerHTML = String(dias).padStart(2, '0') + "<span class='block text-marsala text-lg font-normal mt-2'>Días</span>";
+                    document.getElementById('hours').innerHTML = String(horas).padStart(2, '0') + "<span class='block text-marsala text-lg font-normal mt-2'>Horas</span>";
+                    document.getElementById('minutes').innerHTML = String(minutos).padStart(2, '0') + "<span class='block text-marsala text-lg font-normal mt-2'>Minutos</span>";
+                    document.getElementById('seconds').innerHTML = String(segundos).padStart(2, '0') + "<span class='block text-marsala text-lg font-normal mt-2'>Segundos</span>";
+                }
+            }
+            
+            actualizarCountdown();
+            const intervalo = setInterval(actualizarCountdown, 1000);
+        });
+    </script>
+</body>
+</html>
